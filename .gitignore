@@ -23,3 +23,8 @@ dist-ssr
 *.sln
 *.sw?
 .vercel
+
+# Local agent and planning notes (kept out of the repository)
+/CLAUDE.md
+/design-system.md
+/research.md
